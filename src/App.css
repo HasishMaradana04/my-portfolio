@@ -1,0 +1,28 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', 'Roboto', Arial, sans-serif;
+  background: linear-gradient(135deg, #222032 40%, #2a2a42 100%);
+  min-height: 100vh;
+  color: #eee;
+}
+
+.App {
+  min-height: 100vh;
+  background: transparent;
+}
+
+.main-content {
+  padding: 2rem 0;
+}
+
+/* Optional: Add smooth transitions for theme changes */
+* {
+  transition: background 0.3s, color 0.3s;
+}
+
+/* Hide scrollbars for a neat look */
+::-webkit-scrollbar {
+  width: 0;
+  background: transparent;
+}

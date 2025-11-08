@@ -1,0 +1,17 @@
+.home-edu {
+  margin-top: 36px;
+  font-size: 1.2rem;
+  color: #eee;
+  text-align: left;
+  background: rgba(30, 30, 60, 0.6);
+  padding: 24px 18px;
+  border-radius: 12px;
+  box-shadow: 0 1px 10px rgba(60, 150, 170, 0.05);
+  max-width: 500px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.home-edu p {
+  margin: 0 0 18px 0;
+}

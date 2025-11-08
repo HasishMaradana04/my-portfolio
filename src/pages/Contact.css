@@ -1,0 +1,62 @@
+.contact-section {
+  min-height: 90vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(120deg, #2b2250 38%, #40a9ff 110%);
+  animation: contactGradientMove 8s ease-in-out infinite alternate;
+  width: 100%;
+  position: relative;
+  flex-direction: column;
+}
+
+@keyframes contactGradientMove {
+  from { background: linear-gradient(120deg, #2b2250 38%, #40a9ff 100%);}
+  to { background: linear-gradient(120deg, #232343 13%, #73fdff 85%, #2a2a42 100%);}
+}
+
+.contact-card {
+  background: rgba(35, 38, 70, 0.93);
+  border-radius: 30px;
+  box-shadow: 0 8px 36px 3px #55ffff55, 0 2px 32px rgba(80, 200, 255, 0.16);
+  max-width: 570px;
+  width: 92vw;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 48px 32px 54px 32px;
+  border: 2px solid #54f0fb55;
+  text-align: center;
+}
+
+.contact-card h1 {
+  color: #51ebfa;
+  font-size: 2.2rem;
+  font-weight: bold;
+  letter-spacing: 2px;
+  margin-bottom: 18px;
+  text-shadow: 0 2px 10px #40a9ff44;
+}
+
+.contact-card p,
+.contact-card a {
+  color: #d6ffff;
+  font-size: 1.18rem;
+  line-height: 1.7;
+  margin-top: 10px;
+  margin-bottom: 10px;
+  text-decoration: none;
+  word-break: break-all;
+}
+
+.contact-card a {
+  color: #40a9ff;
+  text-shadow: 0 2px 8px #52fdffc0;
+  transition: color 0.20s;
+}
+
+.contact-card a:hover {
+  color: #42ffd9;
+  text-decoration: underline;
+}
